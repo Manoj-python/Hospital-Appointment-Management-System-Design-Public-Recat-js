@@ -1,8 +1,9 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://127.0.0.1:8000/api/',
+  baseURL: 'http://13.232.106.114:8000/api/', // ✅ Use your EC2 public IP!
 });
+
 
 api.interceptors.request.use((config) => {
   const publicPaths = ['register/doctor/', 'register/patient/', 'login/'];
